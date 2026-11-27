@@ -120,6 +120,12 @@ cin >> destination.capacity;
 
 cout << "Enter destination current load: ";
 cin >> destination.currentLoad;
+    if (cin.fail()) {
+
+    cout << "INVALID: Please enter numbers only." << endl;
+
+    return 1;
+    }
 
 printTransferRecommendation(source, destination);
 
